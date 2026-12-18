@@ -327,16 +327,16 @@
         </p>
       </div>
 
-      <!-- Music Toggle & Quick RSVP -->
+      <!-- Music Toggle & Quick Venue Shortcut -->
       <div class="flex items-center gap-2 shrink-0">
         <button id="audio-toggle-btn" type="button" aria-label="Toggle Wedding Music"
                 class="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-lotusBlush/40 bg-plumRoyal/85 text-lotusBlush text-xs font-medium hover:bg-magentaVelvet transition">
           <span id="audio-icon">🔇</span>
           <span id="audio-label" class="hidden sm:inline">Music Off</span>
         </button>
-        <a href="#rsvp-section"
+        <a href="#venue-section"
            class="px-3.5 py-1.5 rounded-full bg-gradient-to-r from-roseVibrant via-magentaDeep to-goldAntique text-white font-semibold text-xs shadow hover:brightness-110 transition">
-          RSVP
+          📍 Venue
         </a>
       </div>
     </div>
@@ -600,7 +600,7 @@
     </section>
 
     <!-- SECTION F: VENUE & RESIDENCE WITH GOOGLE MAPS -->
-    <section class="reveal-section mirror-frame rounded-3xl p-6 sm:p-8 space-y-6">
+    <section id="venue-section" class="reveal-section mirror-frame rounded-3xl p-6 sm:p-8 space-y-6">
       <div class="text-center">
         <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">विवाह स्थळ व निवास</p>
         <h2 class="font-serif text-2xl sm:text-3xl text-ivoryCream mt-1">
@@ -661,77 +661,47 @@
       </div>
     </section>
 
-    <!-- SECTION G: INTERACTIVE WHATSAPP RSVP -->
-    <section id="rsvp-section" class="reveal-section mirror-frame rounded-3xl p-6 sm:p-8">
-      <div class="text-center mb-6">
-        <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">आपली उपस्थिती प्रार्थनीय</p>
-        <h2 class="font-serif text-2xl sm:text-3xl text-ivoryCream mt-1">
-          RSVP via WhatsApp
+    <!-- SECTION G: SOCIAL AWARENESS MESSAGE -->
+    <section id="social-pledge-section" class="reveal-section mirror-frame rounded-3xl p-6 sm:p-8 text-center space-y-5">
+      <div>
+        <p class="text-xs uppercase tracking-[0.25em] text-roseVibrant font-semibold">सामाजिक संदेश • Social Awareness</p>
+        <h2 class="font-marathi text-xl sm:text-2xl font-bold text-goldChampagne mt-1.5">
+          संकल्प एका सुजाण सोहळ्याचा
         </h2>
-        <p class="text-xs sm:text-sm text-lotusBlush/85 mt-1">
-          Confirm your presence directly with the family on WhatsApp
+        <p class="font-marathi text-xs sm:text-sm text-ivoryCream/90 mt-2 max-w-lg mx-auto leading-relaxed">
+          आपली स्नेहपूर्ण उपस्थिती आणि शुभाशिर्वाद हाच आमचा खरा आहेर आहे. या मंगल प्रसंगी आपण सर्व मिळून एक छोटासा सामाजिक संकल्प करूया:
         </p>
       </div>
 
-      <form id="rsvp-form" class="space-y-4">
-        <div>
-          <label for="rsvp-name" class="block text-xs font-medium text-goldChampagne mb-1.5">
-            आपले नाव / Guest or Family Name *
-          </label>
-          <input id="rsvp-name" type="text" required placeholder="उदा. शर्मा परिवार / Sharma Family"
-                 class="w-full px-4 py-3 rounded-xl bg-wineDeep/90 border border-lotusBlush/35 text-ivoryCream placeholder-lotusBlush/40 text-sm focus:outline-none focus:border-roseVibrant" />
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 text-left">
+        <div class="rounded-2xl border border-goldChampagne/35 bg-wineDeep/80 p-4 space-y-1.5">
+          <p class="font-marathi text-sm font-bold text-goldChampagne">🌾 अन्न हे पूर्णब्रह्म</p>
+          <p class="font-marathi text-xs text-ivoryCream/90 leading-relaxed">
+            ताटात हवे तेवढेच वाढून घ्या — अन्नाचा एकही कण वाया जाऊ देऊ नका.
+          </p>
+          <p class="text-[11px] text-lotusBlush/75">Zero Food Waste</p>
         </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div>
-            <label for="rsvp-status" class="block text-xs font-medium text-goldChampagne mb-1.5">
-              उपस्थिती / Attendance
-            </label>
-            <select id="rsvp-status"
-                    class="w-full px-4 py-3 rounded-xl bg-wineDeep/90 border border-lotusBlush/35 text-ivoryCream text-sm focus:outline-none focus:border-roseVibrant">
-              <option value="आम्ही नक्की उपस्थित राहू (Joyfully Attending)">आम्ही नक्की उपस्थित राहू (Attending)</option>
-              <option value="हळद आणि शुभविवाह दोन्ही (Both Haldi & Wedding)">दोन्ही कार्यक्रम (Haldi &amp; Wedding)</option>
-              <option value="शुभेच्छा पाठवत आहोत (Sending Warm Blessings)">शुभेच्छा पाठवत आहोत (Blessings)</option>
-            </select>
-          </div>
-
-          <div>
-            <label for="rsvp-guests" class="block text-xs font-medium text-goldChampagne mb-1.5">
-              सदस्य संख्या / Number of Guests
-            </label>
-            <select id="rsvp-guests"
-                    class="w-full px-4 py-3 rounded-xl bg-wineDeep/90 border border-lotusBlush/35 text-ivoryCream text-sm focus:outline-none focus:border-roseVibrant">
-              <option value="1">1 Guest</option>
-              <option value="2" selected>2 Guests (Couple)</option>
-              <option value="3">3 Guests</option>
-              <option value="4">4 Guests (Family)</option>
-              <option value="5+">5+ Family Members</option>
-            </select>
-          </div>
+        <div class="rounded-2xl border border-goldChampagne/35 bg-wineDeep/80 p-4 space-y-1.5">
+          <p class="font-marathi text-sm font-bold text-goldChampagne">🌱 वृक्षसंवर्धन संकल्प</p>
+          <p class="font-marathi text-xs text-ivoryCream/90 leading-relaxed">
+            नवदांपत्याच्या शुभाशीर्वादासाठी एक रोप लावा व निसर्ग जपण्याचा संकल्प करा.
+          </p>
+          <p class="text-[11px] text-lotusBlush/75">Plant a Tree • Save Nature</p>
         </div>
 
-        <div>
-          <label for="rsvp-side" class="block text-xs font-medium text-goldChampagne mb-1.5">
-            कडील पाहुणे / Invited By
-          </label>
-          <select id="rsvp-side"
-                  class="w-full px-4 py-3 rounded-xl bg-wineDeep/90 border border-lotusBlush/35 text-ivoryCream text-sm focus:outline-none focus:border-roseVibrant">
-            <option value="वधू पक्ष (निकम परिवार - Dhanshree)">वधू पक्ष • Bride Side (निकम परिवार)</option>
-            <option value="वर पक्ष (सिंग परिवार - Mohit)">वर पक्ष • Groom Side (सिंग परिवार)</option>
-          </select>
+        <div class="rounded-2xl border border-goldChampagne/35 bg-wineDeep/80 p-4 space-y-1.5">
+          <p class="font-marathi text-sm font-bold text-goldChampagne">⛑️ सुरक्षित प्रवास</p>
+          <p class="font-marathi text-xs text-ivoryCream/90 leading-relaxed">
+            समारंभानंतर घरी परतताना वेगमर्यादा पाळा — हेल्मेट व सीटबेल्ट अवश्य वापरा.
+          </p>
+          <p class="text-[11px] text-lotusBlush/75">Drive Safe • Value Life</p>
         </div>
-
-        <button type="submit"
-                class="w-full mt-2 py-3.5 px-6 rounded-full bg-gradient-to-r from-[#1ea851] to-[#128c7e] hover:brightness-110 text-white font-semibold text-sm sm:text-base shadow-lg flex items-center justify-center gap-2.5 transition transform active:scale-[0.99]">
-          <span>💬</span>
-          <span>Send RSVP on WhatsApp</span>
-        </button>
-      </form>
-
-      <div id="rsvp-success" class="hidden mt-4 p-4 rounded-2xl border border-goldChampagne/50 bg-plumRoyal/90 text-center">
-        <p class="font-marathi text-sm text-goldChampagne font-semibold">🙏 मनःपूर्वक धन्यवाद!</p>
-        <p class="text-xs text-lotusBlush/90 mt-1">Your RSVP message has been prepared for WhatsApp.</p>
       </div>
+
+      <p class="font-marathi text-xs text-lotusBlush/85 pt-1">
+        🪷 छोटे पाऊल, मोठा बदल — समाजहितासाठी निकम व सिंग परिवारातर्फे सस्नेह आवाहन 🪷
+      </p>
     </section>
 
     <!-- FOOTER -->
@@ -925,8 +895,6 @@
       if (guestName) {
         document.getElementById("curtain-guest-badge").textContent = `सस्नेह निमंत्रण • ${guestName}`;
         document.getElementById("header-guest-name").innerHTML = `निमंत्रित: <span class="text-goldChampagne font-semibold">${guestName}</span>`;
-        const rsvpNameInput = document.getElementById("rsvp-name");
-        if (rsvpNameInput) rsvpNameInput.value = guestName;
       }
 
       /* Google Calendar & .ICS Builders */
@@ -1190,22 +1158,6 @@
         document.querySelectorAll(".reveal-section").forEach((s) => obs.observe(s));
       }
 
-      /* RSVP Handler */
-      function initRsvpForm() {
-        const form = document.getElementById("rsvp-form");
-        if (!form) return;
-        form.addEventListener("submit", (e) => {
-          e.preventDefault();
-          const name = document.getElementById("rsvp-name").value.trim() || "Guest";
-          const status = document.getElementById("rsvp-status").value;
-          const guests = document.getElementById("rsvp-guests").value;
-          const side = document.getElementById("rsvp-side").value;
-          const msg = `🙏 *सस्नेह नमस्कार! शुभविवाह RSVP*\nचि. सौ. का. धनश्री & चि. मोहित (२४/०१/२०२७)\n\n• *नाव:* ${name}\n• *उपस्थिती:* ${status}\n• *सदस्य संख्या:* ${guests}\n• *पक्ष:* ${side}\n\nवधू-वरास मनःपूर्वक शुभाशिर्वाद! 🪷✨`;
-          document.getElementById("rsvp-success").classList.remove("hidden");
-          window.open(`https://wa.me/${INVITE_SETTINGS.whatsappNumber}?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
-        });
-      }
-
       /* Admin / Customizer Drawer */
       function initStudioTools() {
         const drawer = document.getElementById("studio-drawer");
@@ -1270,7 +1222,6 @@
         initThreePalaceReveal();
         initCountdown();
         initScrollReveal();
-        initRsvpForm();
         initStudioTools();
       });
     })();
