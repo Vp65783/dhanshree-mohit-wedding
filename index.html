@@ -274,20 +274,26 @@
     </div>
 
     <!-- Top Sacred Blessing on Curtain -->
-    <div class="relative z-10 pt-8 sm:pt-12 px-4 text-center pointer-events-none">
+    <div class="relative z-10 pt-6 sm:pt-10 px-4 text-center pointer-events-none">
       <p class="font-marathi text-xs sm:text-sm tracking-widest text-goldChampagne mb-1.5">
         || श्री गणेशाय नमः ||
       </p>
       <p id="curtain-guest-badge" class="inline-block px-4 py-1 rounded-full border border-lotusBlush/45 bg-wineDeep/75 backdrop-blur-md text-xs sm:text-sm text-lotusBlush font-medium tracking-wide shadow-lg">
         सस्नेह निमंत्रण • Honoured Guest
       </p>
-      <h1 class="mt-3 font-marathi text-2xl sm:text-3xl font-bold gold-foil-text leading-relaxed pt-4">
+      <h1 class="mt-2 font-marathi text-2xl sm:text-3xl font-bold gold-foil-text leading-relaxed pt-4">
         चि. सौ. का. धनश्री &amp; चि. मोहित
       </h1>
     </div>
 
-    <!-- Center Tap Prompt Ring -->
-    <div id="tap-prompt-container" class="relative z-10 flex flex-col items-center justify-center text-center px-6 mt-48 sm:mt-56 pointer-events-none transition-all duration-700">
+    <!-- Center Shree Ganesha Medallion & Tap Prompt -->
+    <div id="tap-prompt-container" class="relative z-10 flex flex-col items-center justify-center text-center px-6 pointer-events-none transition-all duration-700">
+      <div id="ganpati-open-trigger"
+           class="pointer-events-auto mb-5 w-40 h-40 sm:w-48 sm:h-48 rounded-full overflow-hidden border-2 border-goldChampagne/85 bg-[#4a0b15] shadow-goldGlow cursor-pointer hover:scale-105 active:scale-95 transition-transform duration-300 animate-float-slow">
+        <img src="ganpati.jpg"
+             alt="श्री गणेशाय नमः"
+             class="w-full h-full object-cover scale-[1.09] select-none" />
+      </div>
       <button id="open-invite-btn" type="button"
               class="pointer-events-auto group relative px-7 py-3.5 rounded-full border border-goldChampagne/85 bg-gradient-to-r from-plumRoyal/95 via-magentaDeep/90 to-plumRoyal/95 backdrop-blur-md text-ivoryCream font-serif tracking-widest uppercase text-xs sm:text-sm shadow-roseGlow hover:scale-105 active:scale-95 transition-all duration-300">
         <span class="relative z-10 flex items-center gap-2.5">
@@ -295,13 +301,13 @@
           स्पर्श करा • Open Invitation
         </span>
       </button>
-      <p class="mt-3 text-[11px] sm:text-xs text-lotusBlush/85 tracking-wider">
+      <p class="mt-2.5 text-[11px] sm:text-xs text-lotusBlush/85 tracking-wider">
         Music &amp; 3D Rose-Gold Reveal Enabled
       </p>
     </div>
 
     <!-- Bottom Monogram -->
-    <div class="relative z-10 pb-8 text-center pointer-events-none">
+    <div class="relative z-10 pb-6 sm:pb-8 text-center pointer-events-none">
       <p class="font-display text-sm sm:text-base tracking-[0.28em] text-goldChampagne/85">
         D &amp; M • 24.01.2027
       </p>
@@ -1085,8 +1091,10 @@
           document.getElementById("tap-prompt-container").style.opacity = "0";
           setTimeout(() => overlay.classList.add("opened"), 650);
         }
+        const ganpatiTrigger = document.getElementById("ganpati-open-trigger");
         openBtn.addEventListener("click", triggerOpen);
         canvas.addEventListener("click", triggerOpen);
+        if (ganpatiTrigger) ganpatiTrigger.addEventListener("click", triggerOpen);
 
         if (!canvas || typeof THREE === "undefined") return;
 
